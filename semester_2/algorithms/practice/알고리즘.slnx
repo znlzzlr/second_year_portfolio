@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="03.Heap_Tree/03.Heap_Tree.vcxproj" Id="72b5ed80-322f-4623-9767-24967a954e00" />
+  <Project Path="05.Huffman/Project1.vcxproj" Id="5f520bbc-8cac-4801-b7da-0c07bf4fcb35" />
+  <Project Path="07.Graph/07.Graph.vcxproj" Id="db8b257b-bf6e-4425-a2ff-5f7b3a02662d" />
+  <Project Path="08.ListGraph/08.ListGraph.vcxproj" Id="b8d0d592-37ce-4569-9d6c-8c9ae925ef15" />
+  <Project Path="09.Prim_MST/09.Prim_MST.vcxproj" Id="58cd85d1-3c65-46a8-9797-df37ac0d8de1" />
+  <Project Path="10.Kruskal_MST/10.Kruskal_MST.vcxproj" Id="0289b6c1-dd75-43b8-8e28-f0ec557190fc" />
+  <Project Path="11.Dijkstra/11.Dijkstra.vcxproj" Id="c7475dd0-44d2-4a5a-b017-b837554ace43" />
+  <Project Path="12.Sort/12.Sort.vcxproj" Id="0f9ed5c9-4f44-435e-83f8-54d637c3692c" />
+  <Project Path="13.Sort_bubble_shell/13.Sort_bubble_shell.vcxproj" Id="095d06a9-50ac-4f18-8fde-d22958b7f186" />
+  <Project Path="13.Sort_merge/13.Sort_merge.vcxproj" Id="c116aeb1-1a0b-43ee-9915-cd11c32529c6" />
+  <Project Path="Sort_quick/Sort_quick.vcxproj" Id="882eb307-d0f0-4490-b26d-34fdddcc6c68" />
+  <Project Path="task_Eng_Sort/task_Eng_Sort.vcxproj" Id="e42544e4-5c33-458a-a95e-e86f35e7f24d" />
+  <Project Path="task_muning/task_muning.vcxproj" Id="d25ba964-a327-4f2e-ade8-f7f53a26d16e" />
+</Solution>
