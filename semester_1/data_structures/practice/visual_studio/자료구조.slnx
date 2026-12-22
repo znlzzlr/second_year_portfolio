@@ -1,0 +1,24 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="1.스택(나혼자)/스택(나혼자).vcxproj" Id="00ff4535-e3b1-40c6-8d9e-d4345ff59349" />
+  <Project Path="1.스택(수업때)/스택(수업때).vcxproj" Id="3d1a1b9a-3ed9-4a43-a733-c6ff755a883e" />
+  <Project Path="10.연결리스트스택/10.연결리스트스택.vcxproj" Id="decdc709-c310-47fe-820c-dc277312300f" />
+  <Project Path="10.연결리스트큐/10.연결리스트큐.vcxproj" Id="de5efe0e-aab1-4764-ab49-08f8611ace8a" />
+  <Project Path="11.이원연리(음악선택)/11.이원연리(음악선택).vcxproj" Id="60ad1fc7-0400-426c-9a49-b4fec427ebc1" />
+  <Project Path="11.이중원형연결리스트/11.이중원형연결리스트.vcxproj" Id="0ceb1ff2-8977-4f95-8f8b-4433749f9c3a" />
+  <Project Path="12.레벨순회/12.레벨순회.vcxproj" Id="2e038c78-ae11-4de5-9bd8-e1c73451e4db" />
+  <Project Path="13.이진탐색트리/13.이진탐색트리.vcxproj" Id="a4e28bfc-4356-48c7-85bb-a3288e69ddee" />
+  <Project Path="14.메뉴이진탐색트리(과제)/14.메뉴이진탐색트리(과제).vcxproj" Id="a72643db-a751-4ee4-bdf7-2a92381ea32d" />
+  <Project Path="2.후위표기수식계산/후위표기수식계싼.vcxproj" Id="343819ba-fe9b-43c1-b125-55f2b8e20a01" />
+  <Project Path="3.괄호검사/3.괄호검사.vcxproj" Id="dbf951f6-f797-4a7a-84f4-40e8fcaaec83" />
+  <Project Path="3.미로탐색(과제)/3.미로탐색(과제).vcxproj" Id="5d54dfb4-fe80-4b23-9d50-4cb1339b5726" />
+  <Project Path="5.후위표기수식변환/5.후위표기수식변환.vcxproj" Id="d6cc6f05-67d6-4c6b-8f95-796f62e2f198" />
+  <Project Path="6.동적할당,스택/6.동적할당,스택.vcxproj" Id="fddeb014-0058-4537-bfd6-d461f6362e84" />
+  <Project Path="6.큐/6.큐.vcxproj" Id="bc5d5a4c-31fe-46e9-8853-c72bcd3f4d5d" />
+  <Project Path="7.연결리스트/7.연결리스트.vcxproj" Id="e465ec91-f4eb-4df4-b30e-a74b7ca7a5a1" />
+  <Project Path="8.다항식처리/8.다항식처리.vcxproj" Id="bee2c2b1-2be4-4e69-a0eb-102dc3f3de5e" />
+  <Project Path="9.원형,다중연결리스트/9.원형,다중연결리스트.vcxproj" Id="1aaf88f1-fd37-4470-9f61-7f9d7322dcf5" />
+</Solution>

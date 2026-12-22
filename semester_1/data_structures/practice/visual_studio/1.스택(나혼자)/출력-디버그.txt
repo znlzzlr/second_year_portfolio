@@ -1,0 +1,11 @@
+﻿'스택(나혼자).exe'(Win32): 'M:\znlzzlr(M)\School\0_.2학년 1학기\자료구조\visual_studio\x64\Debug\스택(나혼자).exe'을(를) 로드했습니다. 기호가 로드되었습니다.
+'스택(나혼자).exe'(Win32): 'C:\Windows\System32\ntdll.dll'을(를) 로드했습니다. 
+'스택(나혼자).exe'(Win32): 'C:\Windows\System32\kernel32.dll'을(를) 로드했습니다. 
+'스택(나혼자).exe'(Win32): 'C:\Windows\System32\KernelBase.dll'을(를) 로드했습니다. 
+'스택(나혼자).exe'(Win32): 'C:\Windows\System32\vcruntime140d.dll'을(를) 로드했습니다. 
+'스택(나혼자).exe'(Win32): 'C:\Windows\System32\ucrtbased.dll'을(를) 로드했습니다. 
+39140 스레드가 종료되었습니다(코드: 0 (0x0)).
+10124 스레드가 종료되었습니다(코드: 3221225786 (0xc000013a)).
+15968 스레드가 종료되었습니다(코드: 3221225786 (0xc000013a)).
+39460 스레드가 종료되었습니다(코드: 3221225786 (0xc000013a)).
+'[18648] 스택(나혼자).exe' 프로그램이 종료되었습니다(코드: 3221225786 (0xc000013a)).

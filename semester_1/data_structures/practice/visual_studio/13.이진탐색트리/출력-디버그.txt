@@ -1,0 +1,14 @@
+'13.STL.exe'(Win32): 'M:\znlzzlr(M)\School\0_.2학년 1학기\객체지향\visual_studio\x64\Debug\13.STL.exe'을(를) 로드했습니다. 기호가 로드되었습니다.
+'13.STL.exe'(Win32): 'C:\Windows\System32\ntdll.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\kernel32.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\KernelBase.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\apphelp.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\msvcp140d.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\vcruntime140d.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\vcruntime140_1d.dll'을(를) 로드했습니다. 
+'13.STL.exe'(Win32): 'C:\Windows\System32\ucrtbased.dll'을(를) 로드했습니다. 
+11880 스레드가 종료되었습니다(코드: 0 (0x0)).
+47032 스레드가 종료되었습니다(코드: 3221225786 (0xc000013a)).
+46056 스레드가 종료되었습니다(코드: 3221225786 (0xc000013a)).
+26580 스레드가 종료되었습니다(코드: 3221225786 (0xc000013a)).
+'[46340] 13.STL.exe' 프로그램이 종료되었습니다(코드: 3221225786 (0xc000013a)).
