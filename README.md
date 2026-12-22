@@ -22,9 +22,10 @@ second_year_portfolio/
 - 객체지향언어(C++)
 - 자료구조
 
-### 1학기
+### 2학기
 - 알고리즘
 - 객제지향언어(Java)
 - 빅데이터기초
 
-[노션 주소]: https://app.notion.com/p/2-321ae6c943da802cae49f91a4198ba11?source=copy_link
+## 노션 주소
+- https://app.notion.com/p/2-321ae6c943da802cae49f91a4198ba11?source=copy_link
