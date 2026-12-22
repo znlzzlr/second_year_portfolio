@@ -6,9 +6,10 @@
 oop_cpp/
 ├── README.md
 └── practice/
-    └── visual_studio/
-        ├── 객체지향언어.slnx
-        └── 각 실습 프로젝트 폴더/
+│   ├── 객체지향언어.slnx
+│   └── 각 실습 프로젝트 폴더/
+└── assignments/
+    └── 과제별 폴더/
 ```
 
 ## 주요 학습 내용

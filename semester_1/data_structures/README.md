@@ -6,9 +6,8 @@
 data_structures/
 ├── README.md
 ├── practice/
-│   └── visual_studio/
-│       ├── 자료구조.slnx
-│       └── 각 실습 프로젝트 폴더/
+│   ├── 자료구조.slnx
+│   └── 각 실습 프로젝트 폴더/
 └── assignments/
     └── 과제별 폴더/
 ```
