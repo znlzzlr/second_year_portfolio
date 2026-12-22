@@ -1,0 +1,14 @@
+
+
+
+생성자 함수는 해당 형식으로 선언되어 캐릭터의 이동거리와 초기 위치를 설정
+GameObject(int startX, int startY, int distance)
+
+getx, gety를 통해 좌표를 리턴
+
+collide 함수를 통해 호출한 객체와 파라미터 객체의 충돌을 판별 (참 거짓)
+
+///
+
+각 객체에서 getShape함수를 통해 각 캐릭터에 해당하는 문자를 출력
+

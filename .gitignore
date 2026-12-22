@@ -1,0 +1,22 @@
+# Visual Studio 자동 생성 파일
+.vs/
+x64/
+x86/
+Debug/
+Release/
+
+# 빌드 결과물
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+
+# 개인별 프로젝트 설정
+*.user
+*.suo
+
+# 과제 제출 파일
+*.hwp
+*.docx
+*.doc

@@ -1,0 +1,29 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="1.iostream,string/1.iostream.vcxproj" Id="5a031823-73eb-433f-b697-124e04d2dea3" />
+  <Project Path="10.연산자중복(외부함수)/10.연산자중복(외부함수).vcxproj" Id="45611bc5-6927-4fc2-8847-dbefebca66bc" />
+  <Project Path="11.접근지정자/11.접근지정자.vcxproj" Id="64e57a12-5deb-4912-9705-a5d872b59231" />
+  <Project Path="11.캐스팅(과제)/11.캐스팅(과제).vcxproj" Id="dbfe2e90-b818-4048-b8c5-ce8cb7ed50dc" />
+  <Project Path="12.가상함수/12.가상함수.vcxproj" Id="ef204b63-d510-4c42-bb16-a5200210cf74" />
+  <Project Path="13.STL/13.STL.vcxproj" Id="b722c261-e6b3-4406-a4d9-4be6baa2cf5b" />
+  <Project Path="13.게임(과제)/13.게임(과제).vcxproj" Id="cfba69a8-1b79-4478-bfa2-3c5f051938fc" />
+  <Project Path="13.제네릭클래스/13.제네릭클래스.vcxproj" Id="713b91c7-cd6f-4654-a2fe-7b8917a1f40d" />
+  <Project Path="13.템플릿일반화구체화/13.템플릿일반화구체화.vcxproj" Id="14bb1848-5e57-4152-92c4-4994137b28c0" />
+  <Project Path="14.삽입연산자/14.삽입연산자.vcxproj" Id="9fb3ccd6-0c2a-4420-b7c8-91161a6c74fd" />
+  <Project Path="14.예외처리/14.예외처리.vcxproj" Id="07c0ad9d-5b09-445b-b764-9f2844639e9a" />
+  <Project Path="2.class/2.class.vcxproj" Id="d0cbd15e-a45e-4320-aa16-f4126b567ddd" />
+  <Project Path="4.커피머신(과제)/4.커피머신(과제).vcxproj" Id="00c94ccd-0dfa-49ac-a04d-3b6dafd2ad8b" />
+  <Project Path="4.파일나누기(지수)/4.파일나누기(지수).vcxproj" Id="0f5ac4aa-ef79-40d4-affe-a042804045d0" />
+  <Project Path="5.this포인터/5.this포인터.vcxproj" Id="aa804b88-1bdd-4120-a6f3-80aba55af3ff" />
+  <Project Path="5.클래스포인터/클래스포인터.vcxproj" Id="842bd04d-4eb6-4e67-bfd7-a49320438a57" />
+  <Project Path="6.객체치환,객체리턴,참조/객체치환,객체리턴.vcxproj" Id="62c37f53-e58f-4139-878f-27a3e2059cf4" />
+  <Project Path="6.동적할당/6.동적할당.vcxproj" Id="e7ef144d-ebef-47d9-9925-7e240be88972" />
+  <Project Path="7.복사생성자/7.복사생성자.vcxproj" Id="f1a44ca5-603f-487b-8d1c-46cb5ddb88b1" />
+  <Project Path="8.static/8.static.vcxproj" Id="ee6bd7b4-0650-4cbf-82a6-de2e9a073a14" />
+  <Project Path="8.연산자중복/8.연산자중복.vcxproj" Id="a4df9482-d578-4cfe-a155-844820d7899b" />
+  <Project Path="8.프렌드/8.프렌드.vcxproj" Id="1c83c7f0-822a-44e1-bbd3-0d9431516c44" />
+  <Project Path="9.상속/9.상속.vcxproj" Id="fb132f62-2721-4153-a46b-63f95b2574fd" />
+</Solution>
