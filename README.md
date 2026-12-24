@@ -13,7 +13,7 @@ second_year_portfolio/
 └── semester_2/
     ├── oop_java/         # 객체지향언어(Java)
     ├── algorithms/       # 알고리즘
-    └── big_data/         # 빅데이터기초
+    └── big_data_basic/   # 빅데이터기초
 ```
 
 ## 과목별 정리
