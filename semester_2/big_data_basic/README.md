@@ -5,7 +5,7 @@
 ## 폴더 구조
 
 ```text
-algorithms/
+big_data_basic/
 ├── README.md
 ├── practice/
 └── ├── 과제별 폴더/
@@ -31,5 +31,5 @@ algorithms/
 
 ## 관련 학습 기록
 
-[알고리즘 노션 필기](https://app.notion.com/p/3cdae6c943da80e6a9f4dec32e076273?source=copy_link)
+[빅데이터기초 노션 필기](https://app.notion.com/p/3cdae6c943da80e6a9f4dec32e076273?source=copy_link)
 노션 페이지는 공유 권한에 따라 열리지 않을 수 있습니다.
