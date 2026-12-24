@@ -29,3 +29,4 @@ second_year_portfolio/
 
 ## 노션 주소
 - https://app.notion.com/p/2-321ae6c943da802cae49f91a4198ba11?source=copy_link
+- 해당 노션에 컴퓨터구조, 선형대수 등 다른 과목의 정리 또한 들어있습니다
